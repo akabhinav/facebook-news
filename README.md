@@ -2,6 +2,11 @@
 
 A high-performance, scalable news feed system built with Java 21 and Clean Architecture principles, designed to handle massive traffic similar to Facebook.
 
+## 📚 Documentation
+
+- **[ARCHITECTURE.md](ARCHITECTURE.md)** - Detailed architecture diagrams and data flow
+- **[DIAGRAMS.md](DIAGRAMS.md)** - Visual Mermaid diagrams (renders in GitHub/IDEs)
+
 ## Architecture Overview
 
 This project follows **Clean Architecture** with clear separation of concerns:
